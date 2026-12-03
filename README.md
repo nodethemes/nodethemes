@@ -16,6 +16,10 @@
 
 Download them all without an account at [nodethemes.com/free-plugins](https://nodethemes.com/free-plugins/).
 
+## WordPress plugins (paid)
+
+- [NodeThemes AI Studio](https://nodethemes.com/product/nodethemes-ai-studio/) – your own multi-model AI platform on WordPress: Claude, ChatGPT, Gemini and Grok in one app ([showcase](https://github.com/nodethemes/nodethemes-ai-studio))
+
 ## WordPress themes
 
 - [FoodieGo](https://nodethemes.com/product/foodiego-restaurant-ordering-theme/) – restaurant ordering theme with no marketplace commission ([Multi-Location add-on](https://nodethemes.com/product/foodiego-multi-location/))
